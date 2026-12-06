@@ -4414,18 +4414,12 @@ const DESTINATION = {
 // -- Travel party (placeholders - edit names/details; no phone/social by design) --
 const TRAVELERS = {
   title: L('The Party', 'ผู้ร่วมเดินทาง'),
-  subtitle: L('Five travellers, one itinerary', 'ห้าผู้เดินทาง หนึ่งแผนการเดินทาง'),
+  subtitle: L('Two travellers, one itinerary', 'สองผู้เดินทาง หนึ่งแผนการเดินทาง'),
   people: [
-    { name: L('Nick', 'นิค'), role: L('Trip lead - planner', 'หัวหน้าทริปและผู้วางแผน'),
+    { name: L('Person 1', 'คนที่ 1'), role: L('Traveller', 'ผู้เดินทาง'),
       home: L('Bangkok', 'กรุงเทพฯ'), detail: L('Itinerary & budget', 'แผนเที่ยวและงบประมาณ'), imageId: 'p-nick' },
-    { name: L('Bank', 'แบงค์'), role: L('Co-driver - navigator', 'คนขับสำรองและคนนำทาง'),
+    { name: L('Person 2', 'คนที่ 2'), role: L('Traveller', 'ผู้เดินทาง'),
       home: L('Bangkok', 'กรุงเทพฯ'), detail: L('Maps & routes', 'แผนที่และเส้นทาง'), imageId: 'p-bank' },
-    { name: L('Tagot', 'ทาก็อต'), role: L('Food & reservations', 'อาหารและการจอง'),
-      home: L('Bangkok', 'กรุงเทพฯ'), detail: L('Books the restaurants', 'จองร้านอาหาร'), imageId: 'p-tagot' },
-    { name: L('P\'Tam', 'พี่ตั้ม'), role: L('Driver', 'คนขับ'),
-      home: L('Tokyo', 'โตเกียว'), detail: L('Friend joining the trip', 'เพื่อนมาเที่ยวด้วย'), imageId: 'p-tum' },
-    { name: L('Jane', 'เจน'), role: L('Driver - photographer', 'คนขับและช่างภาพ'),
-      home: L('Bangkok', 'กรุงเทพฯ'), detail: L('Drives & shoots the trip', 'ขับรถและถ่ายรูปทริป'), imageId: 'p-ellie' },
   ],
 };
 
@@ -7063,7 +7057,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(<App />);
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
       navigator.serviceWorker.register('sw.js').catch(function () {});
-      if (window.caches) caches.open('wwn-kyushu-v104').then(function (c) {
+      if (window.caches) caches.open('wwn-kyushu-v105').then(function (c) {
         c.add(new Request(location.href, { cache: 'reload' })).catch(function () {});
       });
     });
